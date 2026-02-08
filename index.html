@@ -1,0 +1,23 @@
+<!DOCTYPE html> <html> <head> <title>Will You Be My Valentine? 💖</title> <style> body { text-align: center; font-family: Arial; background-color: #FFFFFF; padding-top: 100px; }
+h1 {
+color: #ff3366;
+}
+button {
+padding: 15px 30px;
+font-size: 18px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+#yesBtn {
+background-color: #ff3366;
+color: white;
+}
+#noBtn {
+background-color: #cccccc;
+position: absolute;
+}
+</style>
+
+</head> <body> <h1>Will you be my Valentine? 💘</h1> <button id="yesBtn" onclick="yesClicked()">Yes 💕</button>
+<button id="noBtn" onmouseover="moveNo()">No 😜</button> <div id="result"></div> <script> function moveNo() { let x = Math.random() * (window.innerWidth - 100); let y = Math.random() * (window.innerHeight - 100); let noBtn = document.getElementById("noBtn"); noBtn.style.left = x + "px"; noBtn.style.top = y + "px"; } function yesClicked() { document.body.innerHTML = ` <h1>Congratulations!!! 😍💖</h1> <h2>You are officially and forever Valentine of Shreyanka😘<br>I will choose you today, tomorrow and Forever 🫠😘<br>I Love Youuuu Baba❤️</h2>`; } </script></body> </html>
